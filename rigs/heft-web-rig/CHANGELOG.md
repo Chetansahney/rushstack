@@ -1,6 +1,11 @@
 # Change Log - @rushstack/heft-web-rig
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Tue, 29 Dec 2026 16:20:42 GMT and should not be manually modified.
+
+## 1.5.4
+Tue, 29 Dec 2026 16:20:42 GMT
+
+_Version update only_
 
 ## 1.5.3
 Mon, 21 Dec 2026 01:01:45 GMT

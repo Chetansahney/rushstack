@@ -1,6 +1,11 @@
 # Change Log - @rushstack/typings-generator
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Tue, 29 Dec 2026 16:20:42 GMT and should not be manually modified.
+
+## 0.17.15
+Tue, 29 Dec 2026 16:20:42 GMT
+
+_Version update only_
 
 ## 0.17.14
 Mon, 21 Dec 2026 01:01:45 GMT

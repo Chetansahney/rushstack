@@ -1,6 +1,11 @@
 # Change Log - @rushstack/heft-typescript-plugin
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Tue, 29 Dec 2026 16:20:42 GMT and should not be manually modified.
+
+## 1.3.32
+Tue, 29 Dec 2026 16:20:42 GMT
+
+_Version update only_
 
 ## 1.3.31
 Mon, 21 Dec 2026 01:01:45 GMT

@@ -1,6 +1,11 @@
 # Change Log - @rushstack/rush-published-versions-json-plugin
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Tue, 29 Dec 2026 16:20:42 GMT and should not be manually modified.
+
+## 0.1.30
+Tue, 29 Dec 2026 16:20:42 GMT
+
+_Version update only_
 
 ## 0.1.29
 Mon, 21 Dec 2026 01:01:45 GMT

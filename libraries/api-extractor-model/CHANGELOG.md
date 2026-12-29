@@ -1,6 +1,11 @@
 # Change Log - @microsoft/api-extractor-model
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Tue, 29 Dec 2026 16:20:42 GMT and should not be manually modified.
+
+## 7.33.21
+Tue, 29 Dec 2026 16:20:42 GMT
+
+_Version update only_
 
 ## 7.33.20
 Mon, 21 Dec 2026 01:01:45 GMT

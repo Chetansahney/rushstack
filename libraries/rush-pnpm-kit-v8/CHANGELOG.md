@@ -1,6 +1,11 @@
 # Change Log - @rushstack/rush-pnpm-kit-v8
 
-This log was last generated on Mon, 21 Dec 2026 01:01:45 GMT and should not be manually modified.
+This log was last generated on Tue, 29 Dec 2026 16:20:42 GMT and should not be manually modified.
+
+## 0.2.38
+Tue, 29 Dec 2026 16:20:42 GMT
+
+_Version update only_
 
 ## 0.2.37
 Mon, 21 Dec 2026 01:01:45 GMT
